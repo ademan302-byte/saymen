@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saymen Moges | Graphic Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0F172A;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(12px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:#3FBAB1;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul a:hover{
+    color:#3FBAB1;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(15,23,42,.75),rgba(15,23,42,.9)),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    width:100%;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.hero span{
+    color:#3FBAB1;
+}
+
+.hero h2{
+    color:#cbd5e1;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    margin:30px 10px 0;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:#3FBAB1;
+    color:white;
+}
+
+.btn-secondary{
+    border:2px solid #3FBAB1;
+    color:#3FBAB1;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+/* SECTION */
+
+section{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    color:#3FBAB1;
+    font-size:2.5rem;
+}
+
+/* ABOUT */
+
+.about{
+    text-align:center;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+.skills{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#1E293B;
+    padding:12px 20px;
+    border-radius:30px;
+}
+
+/* PORTFOLIO */
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1E293B;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h3{
+    margin-bottom:10px;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service{
+    background:#1E293B;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.service h3{
+    color:#3FBAB1;
+    margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    background:#1E293B;
+    padding:40px;
+    border-radius:20px;
+}
+
+.contact-box p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.contact-box a{
+    color:#3FBAB1;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    border-top:1px solid #1E293B;
+    text-align:center;
+    padding:30px;
+    color:#94A3B8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:2.8rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+
+<nav>
+<div class="logo">Saymen Moges</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+<h1>Hi, I'm <span>Saymen Moges</span></h1>
+
+<h2>Graphic Designer • Branding Specialist • Social Media Creative</h2>
+
+<p>
+I create professional social media designs, banking advertisements,
+branding materials, logo designs, and creative visual content that
+help businesses stand out and grow.
+</p>
+
+<a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+<a href="#contact" class="btn btn-secondary">Contact Me</a>
+
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+
+<div class="section-title">
+<h2>About Me</h2>
+</div>
+
+<div class="about">
+
+<p>
+I'm Saymen Moges, a passionate graphic designer based in Addis Ababa,
+Ethiopia. I specialize in social media campaigns, banking advertisements,
+branding, logo design, posters, and digital marketing creatives.
+My goal is to transform ideas into visually compelling designs that
+connect with audiences and strengthen brands.
+</p>
+
+<div class="skills">
+<div class="skill">Adobe Photoshop</div>
+<div class="skill">Adobe Illustrator</div>
+<div class="skill">Branding</div>
+<div class="skill">Logo Design</div>
+<div class="skill">Banking Ads</div>
+<div class="skill">Social Media Design</div>
+<div class="skill">Poster Design</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<div class="container">
+
+<div class="section-title">
+<h2>Featured Projects</h2>
+</div>
+
+<div class="portfolio-grid">
+
+<div class="project">
+<img src="project1.jpg" alt="">
+<div class="project-content">
+<h3>Banking Campaign</h3>
+<p>Creative financial advertisement campaign.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="project2.jpg" alt="">
+<div class="project-content">
+<h3>Brand Identity</h3>
+<p>Complete branding and logo design project.</p>
+</div>
+</div>
+
+<div class="project">
+<img src="project3.jpg" alt="">
+<div class="project-content">
+<h3>Social Media Design</h3>
+<p>Professional promotional campaign creatives.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+
+<div class="section-title">
+<h2>Services</h2>
+</div>
+
+<div class="services">
+
+<div class="service">
+<h3>Social Media Design</h3>
+<p>Instagram, Facebook and Telegram creatives.</p>
+</div>
+
+<div class="service">
+<h3>Banking Advertisements</h3>
+<p>Professional financial marketing campaigns.</p>
+</div>
+
+<div class="service">
+<h3>Logo Design</h3>
+<p>Modern and memorable brand identities.</p>
+</div>
+
+<div class="service">
+<h3>Branding</h3>
+<p>Complete visual identity systems.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<div class="section-title">
+<h2>Contact Me</h2>
+</div>
+
+<div class="contact-box">
+
+<p>📧 Email: <a href="mailto:ademan302@gmail.com">ademan302@gmail.com</a></p>
+
+<p>📱 Telegram: @saymen_12</p>
+
+<p>📸 Instagram: @lil_saymen12</p>
+
+<p>📍 Addis Ababa, Ethiopia</p>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Saymen Moges | Graphic Designer</p>
+</footer>
+
+</body>
+</html>
